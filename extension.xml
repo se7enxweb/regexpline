@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="regexpline">
+    <metadata>
+        <name>regexpline</name>
+        <version>3.0.4</version>
+        <status>approved</status>
+        <copyright>Copyright (C) xrowgmbh; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/regexpline</info_url>
+    </metadata>
+</extension>
